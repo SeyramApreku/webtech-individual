@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ama Mensima",
+      "email": "fi1@ashesi.edu.gh",
+      "password": "password123",
+      "role": "faculty_intern"
+    },
+    {
+      "id": 2,
+      "name": "Kojo Owusu",
+      "email": "fi2@ashesi.edu.gh",
+      "password": "password123",
+      "role": "faculty_intern"
+    }
+  ]
+}
+
+
+

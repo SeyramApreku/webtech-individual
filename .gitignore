@@ -1,0 +1,10 @@
+.DS_Store
+htdocs/
+vendor/
+*.log
+*.tmp
+*.bak
+*.swp
+.idea/
+__pycache__/
+.env

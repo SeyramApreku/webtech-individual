@@ -1,0 +1,10 @@
+{
+  "courses": [
+    { "id": 101, "code": "CS101", "title": "Intro to Programming", "term": "Fall 2025", "facultyInternId": 1 },
+    { "id": 202, "code": "CS202", "title": "Data Structures", "term": "Fall 2025", "facultyInternId": 1 },
+    { "id": 303, "code": "CS303", "title": "Databases", "term": "Fall 2025", "facultyInternId": 2 }
+  ]
+}
+
+
+

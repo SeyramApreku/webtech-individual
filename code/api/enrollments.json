@@ -1,0 +1,21 @@
+{
+  "enrollments": {
+    "101": [
+      { "studentId": "S001", "name": "Kwesi Yeboah", "type": "regular" },
+      { "studentId": "S002", "name": "Akua Mensah", "type": "auditor" },
+      { "studentId": "S003", "name": "Yaw Asante", "type": "observer" },
+      { "studentId": "S004", "name": "Abena Owusu", "type": "regular" }
+    ],
+    "202": [
+      { "studentId": "S011", "name": "Kofi Boakye", "type": "regular" },
+      { "studentId": "S012", "name": "Esi Agyeman", "type": "auditor" }
+    ],
+    "303": [
+      { "studentId": "S021", "name": "Kojo Anane", "type": "regular" },
+      { "studentId": "S022", "name": "Afia Serwaa", "type": "observer" }
+    ]
+  }
+}
+
+
+
